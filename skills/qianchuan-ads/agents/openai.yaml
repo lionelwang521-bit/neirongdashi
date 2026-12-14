@@ -1,0 +1,4 @@
+interface:
+  display_name: "千川投放方法论"
+  short_description: "按商品核算千川测试容量，判断素材首测、复测、放量与止损"
+  default_prompt: "请用 $qianchuan-ads 根据我的商品资料和任务台账，核对风险、计算可测容量，并给出下一轮素材方案。"
